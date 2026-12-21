@@ -16,7 +16,11 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 
 - [Astrea](https://github.com/oeg-upm/astrea) - Herramienta genérica de generación de restricciones SHACL a partir de ontologías OWL, no específica de la Comunidad de Madrid.
 - [Chowlk](https://github.com/oeg-upm/Chowlk) - Herramienta genérica de transformación de diagramas de ontologías a código OWL, no específica de la Comunidad de Madrid.
+- [Datos.gob.es MCP](https://github.com/AlbertoUAH/datos-gob-es-mcp) - Servidor MCP para consultar el catálogo de datos abiertos de datos.gob.es. Cubre toda España, no solo la Comunidad de Madrid; sigue en awesome-spain.
 - [FOOPS!](https://github.com/oeg-upm/fair_ontologies) - Herramienta genérica de evaluación FAIR para ontologías y vocabularios, no específica de la Comunidad de Madrid.
+- [Gobierto](https://github.com/PopulateTools/gobierto) - Plataforma de transparencia, presupuestos y participación para administraciones públicas. Cubre toda España, no solo la Comunidad de Madrid; sigue en awesome-spain.
+- [Gobierto Budgets Data](https://github.com/PopulateTools/gobierto-budgets-data) - Datos de presupuestos municipales usados por Gobierto. Cubre toda España, no solo la Comunidad de Madrid; sigue en awesome-spain.
+- [ine-places](https://github.com/PopulateTools/ine-places) - Datos de municipios, provincias y comunidades autónomas del INE. Cubre toda España, no solo la Comunidad de Madrid; sigue en awesome-spain.
 - [LAKSA](https://github.com/UC3M-AWE/laksa) - Herramienta genérica de simulación lagrangiana de cometas para energía eólica aerotransportada, no específica de la Comunidad de Madrid.
 - [Mapeathor](https://github.com/oeg-upm/mapeathor) - Herramienta genérica de traducción de mappings en hojas de cálculo a formatos RML/R2RML, no específica de la Comunidad de Madrid.
 - [MOLTO-IT](https://github.com/uc3m-aerospace/MOLTO-IT) - Herramienta genérica de optimización multiobjetivo de trayectorias interplanetarias, no específica de la Comunidad de Madrid.
